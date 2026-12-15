@@ -1,41 +1,31 @@
-<div align="center">
+for freelance work? do reach, [email](mailto:abhishknads.work@gmail.com) :)
 
-<!-- ULTRA MODERN HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:090d16,35:1e1b4b,70:4338ca,100:06b6d4&height=230&section=header&text=YUSUF%20OMAR%20ALI&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=COMPUTER%20TECHNIQUES%20ENGINEER%20%E2%80%A2%20AI%20%26%20REAL-TIME%20SYSTEMS&descAlignY=62&descSize=15&animation=twinkling" width="100%" />
+📊 **this week i spent my time on:**
+<!--START_SECTION:waka-->
 
-<br/>
+```txt
+No activity tracked
+```
 
-<!-- QUICK NAVIGATION BAR -->
-<a href="#-profile-architecture"><b>Profile</b></a> •
-<a href="#-core-stack"><b>Tech Stack</b></a> •
-<a href="#-flagship-systems"><b>Systems</b></a> •
-<a href="#-live-telemetry"><b>Telemetry</b></a> •
-<a href="#-connect"><b>Connect</b></a>
+<!--END_SECTION:waka-->
 
-<br/><br/>
+if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
 
-<!-- ANIMATED ROLE STREAM -->
-<a href="https://github.com/yusaf50">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=%2F%2F+Real-Time+Person+Monitoring+%26+Vision+Pipelines;%2F%2F+Northern+Technical+University+%E2%80%A2+Computer+Engineering;%2F%2F+Low-Level+VHDL+%26+x86+Systems+to+Modern+AI+Tools;%2F%2F+Network+Diagnostics+%26+QoS+Simulation" alt="Typing SVG" />
-</a>
+<a href="https://www.buymeacoffee.com/abhisheknaiidu" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" alt="Buy Me A Coffee" width="150" ></a>
 
-<br/><br/>
+🚧 **my todoist stats:**
+<!-- TODO-IST:START -->
+🏆  8,004 Karma Points           
+🌸  Completed 0 tasks today           
+✅  Completed 673 tasks so far           
+⏳  Longest streak is 10 days
+<!-- TODO-IST:END -->
 
-<!-- STATUS BADGES -->
-<img src="https://img.shields.io/badge/STATUS-ACTIVE%20BUILDER-06b6d4?style=for-the-badge&labelColor=090d16" />
-<img src="https://img.shields.io/badge/DOMAIN-AI%20%26%20SYSTEMS-6366f1?style=for-the-badge&labelColor=090d16" />
-<img src="https://img.shields.io/badge/BASE-IRAQ-1e293b?style=for-the-badge&labelColor=090d16" />
 
-</div>
+📈 my github stats
 
----
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=abhisheknaiidu&show_icons=true&theme=gotham" alt="abhisheknaiidu" />
 
-## 🧩 Profile Architecture
 
-```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│  IDENTITY   │ Yusuf Omar Ali (@yusaf50)                                 │
-│  DISCIPLINE │ Computer Techniques Engineering — NTU                    │
-│  SPECIALTY  │ Real-Time Computer Vision • Smart Alerts • System Design  │
-│  HARDWARE   │ Low-Level Logic (VHDL / x86) + Applied Software & AI      │
-└─────────────────────────────────────────────────────────────────────────┘
+
+
